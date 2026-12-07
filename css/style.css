@@ -1,0 +1,372 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F8FAF7;
+    color: #17251D;
+}
+
+/* Navigation */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #245C45;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #77A989;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #35483D;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #245C45;
+}
+
+.nav-button,
+.primary-button {
+    background: #245C45;
+    color: white;
+    padding: 13px 23px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* Hero */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 85px 10%;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.tagline {
+    color: #56856A;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 6vw, 76px);
+    line-height: 1.1;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #56856A;
+}
+
+.hero-description {
+    color: #68766C;
+    line-height: 1.8;
+    font-size: 16px;
+    max-width: 480px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.primary-button {
+    display: inline-block;
+}
+
+.secondary-button {
+    border: 1px solid #245C45;
+    color: #245C45;
+    padding: 13px 23px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.hero-stats {
+    display: flex;
+    gap: 35px;
+    margin-top: 55px;
+}
+
+.hero-stats h3 {
+    color: #245C45;
+    font-size: 17px;
+}
+
+.hero-stats p {
+    color: #89948B;
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+/* Hero Illustration */
+
+.hero-visual {
+    width: 380px;
+    height: 380px;
+    flex-shrink: 0;
+}
+
+.visual-circle {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: #DDF3E5;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.car-icon {
+    font-size: 100px;
+    z-index: 2;
+}
+
+.location {
+    position: absolute;
+    font-size: 30px;
+}
+
+.location-one {
+    top: 45px;
+    left: 80px;
+}
+
+.location-two {
+    top: 80px;
+    right: 40px;
+}
+
+.location-three {
+    bottom: 65px;
+    left: 45px;
+}
+
+.route-label {
+    position: absolute;
+    bottom: 30px;
+    font-size: 12px;
+    color: #245C45;
+    font-weight: bold;
+}
+
+/* Common Section */
+
+.ride-options,
+.how-it-works {
+    padding: 85px 10%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.section-heading > p:last-child {
+    color: #758078;
+}
+
+/* Ride Cards */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.ride-card {
+    background: white;
+    padding: 32px;
+    border-radius: 14px;
+    border: 1px solid #E7EEE8;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.ride-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.07);
+}
+
+.card-icon {
+    font-size: 35px;
+    margin-bottom: 22px;
+}
+
+.ride-card h3 {
+    margin-bottom: 15px;
+}
+
+.ride-card p {
+    color: #758078;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.ride-card a {
+    color: #245C45;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* How it works */
+
+.how-it-works {
+    background: #EDF5EE;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.step {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.step span {
+    font-size: 30px;
+    color: #77A989;
+    font-weight: bold;
+}
+
+.step h3 {
+    margin: 18px 0 12px;
+}
+
+.step p {
+    color: #758078;
+    line-height: 1.6;
+}
+
+/* Footer */
+
+footer {
+    background: #193D2E;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #D1E3D7;
+    font-size: 14px;
+}
+
+.copyright {
+    margin-top: 25px;
+    font-size: 12px;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-description {
+        margin: auto;
+    }
+
+    .hero-buttons,
+    .hero-stats {
+        justify-content: center;
+    }
+
+    .cards,
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-visual {
+        width: 300px;
+        height: 300px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 16px;
+        flex-wrap: wrap;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 55px 6%;
+    }
+
+    .hero-stats {
+        gap: 15px;
+    }
+
+    .hero-stats h3 {
+        font-size: 14px;
+    }
+
+    .ride-options,
+    .how-it-works {
+        padding: 60px 6%;
+    }
+}
